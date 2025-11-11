@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Command-Line Contact Book</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #f0f0f0;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 16px;
+        }
+        .terminal {
+            width: 80%;
+            height: 90vh;
+            margin: 2.5vh auto;
+            background-color: #000;
+            border: 2px solid #555;
+            border-radius: 5px;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+        }
+        #output {
+            flex-grow: 1;
+            padding: 15px;
+            overflow-y: auto;
+            line-height: 1.5;
+        }
+        .input-line {
+            display: flex;
+            padding: 10px 15px;
+            background-color: #111;
+        }
+        .prompt {
+            color: #00ff00;
+            margin-right: 10px;
+        }
+        #commandInput {
+            flex-grow: 1;
+            background: none;
+            border: none;
+            color: #f0f0f0;
+            font-family: inherit;
+            font-size: inherit;
+            outline: none;
+        }
+        .output-line {
+            white-space: pre-wrap; /* Allows text to wrap */
+        }
+        .command {
+            color: #00ff00; /* User's typed command color */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="terminal">
+        <div id="output"></div>
+        <div class="input-line">
+            <span class="prompt">&gt;</span>
+            <input type="text" id="commandInput" autofocus>
+        </div>
+    </div>
+
+    <!-- The script that powers the contact book logic -->
+    <script src="script.js"></script>
+
+</body>
+</html>
